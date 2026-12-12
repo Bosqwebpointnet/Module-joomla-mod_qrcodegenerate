@@ -7,8 +7,8 @@ QR Code Generator is a powerful and flexible Joomla module that allows you to ge
 ![Module Overview](Module%20QR%20code%20generator%201.png)
 
 Includes: M
-Compatibility: J4 J5
-In 2 languages: French and English
+Compatibility: J4 J5 J6
+In 4 languages: French, Deutch, Spain and English
 
 🚀 Key Features:
 ✔ Dynamic QR Code generation for URLs, phone numbers, SMS, text, email, YouTube, and Google Maps.
@@ -24,4 +24,4 @@ In 2 languages: French and English
 ⚡ Lightweight and fast: minimal impact on website performance.
 🔒 Secure: works with secured API keys for Google Maps.
 📥 Download now and add interactive QR Codes to your Joomla website!
-https://www.bosqweb.net/extensions-plugins
+[https://www.bosqweb.net/extensions-plugins](https://extensions.joomla.org/extension/mobile/qr-code/qr-code-generator/)
