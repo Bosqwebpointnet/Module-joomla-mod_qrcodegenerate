@@ -24,4 +24,4 @@ In 4 languages: French, Deutch, Spain and English
 ⚡ Lightweight and fast: minimal impact on website performance.
 🔒 Secure: works with secured API keys for Google Maps.
 📥 Download now and add interactive QR Codes to your Joomla website!
-[https://www.bosqweb.net/extensions-plugins](https://extensions.joomla.org/extension/mobile/qr-code/qr-code-generator/)
+(https://extensions.joomla.org/extension/mobile/qr-code/qr-code-generator/)
